@@ -1,0 +1,6 @@
+{
+  "name": "YaraYara Mars",
+  "description": "An immersive futuristic portal exploring the society, government, rights, economy, and justice systems of the YaraYara Mars cooperative colony of the future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
